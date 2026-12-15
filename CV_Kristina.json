@@ -1,0 +1,31 @@
+{
+	"Name" : "Poplavskaya Kristina",
+	"PhoneNumber" : "+375333629125",
+	"Email" : "kristina080103@gmail.com",
+	"Portfolio/CV" : "https://docs.google.com/document/d/1FeNx1NDDnGD7XsusQImYgDjlNSeCxyedRW4i06oO_Bk/edit?tab=t.0",
+	"LinkendIn" : "https://www.linkedin.com/in/kotekristina080103/",
+	"Experience" : [
+		{"company" : "National Academy of Sciences of Belarus",
+		"position" : "Engineer",
+		"responsibilities" : [
+			"Software logic testing and verification: Configuring, debugging, and validating DataRefs systems and component operational logic within Plane Maker. Identifying and isolating integration defects;",
+			"Asset integration testing: Configuring and verifying the correct interaction of 3D objects, animations, and scenes within the simulator (World Editor);",
+			"Performance testing and optimization: identifying bottlenecks, verifying load parameters for geometry (retopology, UVs+), and optimizing assets to meet engine requirements."
+		],
+		"range" : "2024-currently"}
+	],
+	"Education" : [
+		{"name" : "BNTU",
+		"specialization" : "Engineer-Economist",
+		"graduationYear" : 2024}
+	],
+	"Location" : "Minsk",
+	"Courses" : [
+		{"name" : "Software Testing  Belhard Academy",
+		"year" : 2026}
+	],
+	"Language" : [
+		{"name" : "English",
+		"level" : "B1 (Intermediate)"}
+	]
+}
